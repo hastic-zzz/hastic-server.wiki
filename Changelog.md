@@ -1,4 +1,4 @@
-### [0.5.0] - [not released yet]
+### [0.5.0] - 10-14-2020
 #### Changed
 - Replaced `grafana-datasource-kit` library with [@corpglory/tsdb-kit](https://github.com/CorpGlory/tsdb-kit) [#925](https://github.com/hastic/hastic-server/issues/925):
   - MySQL support
