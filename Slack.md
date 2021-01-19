@@ -21,4 +21,6 @@ You need to set the following variables in [config.json](https://github.com/hast
 - click `Add apps`
 - selected the app created at the previous paragraph
 
+![image](https://user-images.githubusercontent.com/1989898/105010942-647fa280-5a4d-11eb-9fd8-c33dbe231d71.png)
+
 See [article in Slack documentation](https://slack.com/intl/en-ru/help/articles/115005265703-Create-a-bot-for-your-workspace) for more info
