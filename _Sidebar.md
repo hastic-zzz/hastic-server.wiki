@@ -11,6 +11,7 @@
 ### Alerting
 * [Webhooks](https://github.com/hastic/hastic-server/wiki/Webhooks)
 * [Prometheus Alertmanager](https://github.com/hastic/hastic-server/wiki/Prometheus-Alertmanager)
+* [Slack](https://github.com/hastic/hastic-server/wiki/Slack)
 
 ### [Supported datasources](https://github.com/hastic/hastic-grafana-app/wiki/Supported-datasources)
 ### Advanced
