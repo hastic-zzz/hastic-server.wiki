@@ -1,6 +1,6 @@
 ### [0.5.1] - not released yet
 #### Added
-- Slack: support images in webhooks [#801](https://github.com/hastic/hastic-server/issues/801)
+- Slack: support images in alerts [#801](https://github.com/hastic/hastic-server/issues/801)
 
 #### Fixed
 - Alerting doesn't work for Anomaly analytic units [#938](https://github.com/hastic/hastic-server/issues/938)
