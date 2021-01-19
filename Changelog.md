@@ -1,3 +1,10 @@
+### [0.5.1] - not released yet
+#### Added
+- Slack: support images in webhooks [#801](https://github.com/hastic/hastic-server/issues/801)
+
+#### Fixed
+- Alerting doesn't work for Anomaly analytic units [#938](https://github.com/hastic/hastic-server/issues/938)
+
 ### [0.5.0] - 10-14-2020
 #### Changed
 - Replaced `grafana-datasource-kit` library with [@corpglory/tsdb-kit](https://github.com/CorpGlory/tsdb-kit) [#925](https://github.com/hastic/hastic-server/issues/925):
